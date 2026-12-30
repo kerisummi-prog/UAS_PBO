@@ -1,0 +1,56 @@
+:root { --kuning:#ffc400; --kuning-tua:#e8a900; --merah:#d5111e; --gelap:#120305; --judul:Impact,"Arial Narrow",sans-serif; --tepi:max(16px,calc((100% - 1160px)/2)); }
+* { box-sizing:border-box; }
+body { margin:0; font-family:"Segoe UI",Arial,sans-serif; color:#333; background:#eee; }
+h1,h2 { font-family:var(--judul); font-weight:400; text-transform:uppercase; letter-spacing:.03em; }
+h1 { margin:0; font-size:2.2rem; }
+h2 { margin:0 0 18px; color:#9a6b00; }
+.card form h2 { margin-top:28px; }
+
+/* Header kuning */
+.atas { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; padding:14px var(--tepi); color:var(--gelap); background:linear-gradient(var(--kuning),var(--kuning-tua)); }
+.atas nav { display:flex; gap:28px; }
+.atas a { font:1.2rem var(--judul); text-transform:uppercase; text-decoration:none; color:var(--gelap); }
+.atas a:hover { text-decoration:underline; }
+
+/* Panggung dan popcorn */
+.panggung { display:flex; justify-content:center; align-items:flex-end; gap:30px; padding:28px 16px; background:radial-gradient(ellipse at 50% 0,var(--merah),#4a050c 55%,var(--gelap)); }
+.panggung p { margin:0; color:#fff; font:clamp(2.2rem,8vw,4.5rem) var(--judul); text-transform:uppercase; }
+.popcorn { flex:none; width:90px; height:100px; border-top:16px solid #ffe8a3; background:repeating-linear-gradient(90deg,var(--merah) 0 13px,#fff 13px 26px); clip-path:polygon(0 0,100% 0,84% 100%,16% 100%); }
+
+.container { max-width:1192px; margin:28px auto; padding:0 16px; }
+.card { padding:24px; background:#fff; border-top:6px solid var(--kuning); box-shadow:0 8px 24px #0002; overflow-x:auto; }
+
+/* Form */
+label { display:block; font-weight:600; margin-bottom:6px; }
+input,select { width:100%; min-height:44px; padding:8px 12px; font:inherit; background:#fff; border:1px solid #ccc; border-radius:3px; }
+fieldset { border:0; padding:0; margin:14px 0; }
+fieldset[hidden] { display:none; }
+.form-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin-bottom:20px; }
+.search { display:flex; flex-wrap:wrap; gap:10px; }
+.search input { flex:1 1 240px; width:auto; }
+
+/* Tombol */
+.btn { display:inline-block; padding:9px 18px; font:1rem var(--judul); text-transform:uppercase; text-decoration:none; color:var(--gelap); background:linear-gradient(#ffd21f,var(--kuning-tua)); border:0; border-radius:3px; cursor:pointer; }
+.btn:hover { filter:brightness(1.1); }
+.btn-delete { color:#fff; background:var(--merah); }
+.btn-cancel { background:#ddd; }
+:focus-visible { outline:3px solid var(--merah); outline-offset:2px; }
+
+/* Tabel */
+table { width:100%; border-collapse:collapse; }
+th { padding:12px; text-align:left; font:1rem var(--judul); text-transform:uppercase; color:var(--kuning); background:var(--gelap); }
+td { padding:12px; border-bottom:1px solid #ddd; }
+tr:hover td { background:#fff8e1; }
+.poster { display:block; width:90px; aspect-ratio:2/3; object-fit:cover; margin-top:6px; box-shadow:0 6px 14px #0006; }
+.inline { display:inline; }
+
+/* Halaman detail: poster di kiri, data di kanan */
+.detail { display:flex; flex-wrap:wrap; align-items:flex-start; gap:24px; }
+.detail .poster { width:180px; margin:0; }
+.detail table { flex:1 1 280px; width:auto; max-width:640px; }
+.detail th { width:170px; font:600 .95rem "Segoe UI",Arial,sans-serif; text-transform:none; color:#666; background:#fff8e1; border-bottom:1px solid #eadfb8; }
+
+footer { display:flex; flex-wrap:wrap; gap:24px; padding:26px var(--tepi); background:var(--kuning); }
+footer a { color:var(--gelap); }
+
+@media (max-width:700px) { .form-grid { grid-template-columns:1fr; } .card { padding:16px; } }

@@ -1,0 +1,2 @@
+USE db_pbo_bioskop;
+ALTER TABLE film ADD COLUMN IF NOT EXISTS foto VARCHAR(100) NULL;
